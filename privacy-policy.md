@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy
 
-_Last updated 4 November 2026._
+_Trio is made by ADHD Labs. Last updated 1 December 2026._
 
 Trio has no servers, no accounts and no analytics. Nothing you type leaves your
 device.
@@ -32,4 +32,4 @@ Trio is safe for all ages. It collects nothing from anyone, children included.
 
 ## Contact
 
-Questions about privacy: **trioadhdlabs@gmail.com**
+Questions about privacy: ADHD Labs, **trioadhdlabs@gmail.com**

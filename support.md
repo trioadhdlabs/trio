@@ -7,7 +7,7 @@ permalink: /support/
 
 ## Contact
 
-Email **trioadhdlabs@gmail.com** and you'll get a reply.
+Email ADHD Labs at **trioadhdlabs@gmail.com** and you'll get a reply.
 
 ## Common questions
 

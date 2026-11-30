@@ -231,6 +231,8 @@ body::before {
   a:hover { color: $ink; }
 }
 
+.made-by { text-align: center; font-size: 13px; color: $muted; margin: 0 0 28px; }
+
 @media (max-width: 480px) {
   .hero h1 { font-size: 2.8em; }
   .features { grid-template-columns: 1fr; }
